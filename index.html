@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Симулятор жизни</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+
+<section id="creator" class="panel">
+  <h1>Внешность</h1>
+  <div id="options"></div>
+  <div class="row">
+    <button class="ghost" id="zoomFace">Лицо</button>
+    <button class="ghost" id="zoomBody">Вся фигура</button>
+  </div>
+  <button class="main" id="toStart">Дальше</button>
+</section>
+
+<section id="start" class="panel hidden wide">
+  <h1>Как начинается жизнь?</h1>
+  <div class="cards">
+    <button class="card" data-life="poor"><b>Нищая жизнь</b><span>Комната в общаге. Денег почти нет.</span></button>
+    <button class="card" data-life="mid"><b>Средний достаток</b><span>Съёмная квартира. Хватает на жизнь.</span></button>
+    <button class="card" data-life="rich"><b>Богатая жизнь</b><span>Особняк. Деньги не проблема.</span></button>
+  </div>
+</section>
+
+<div id="hud" class="hidden">
+  <div id="place"></div>
+  <div id="money"></div>
+  <div class="hint">WASD или стрелки — ходить</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
